@@ -1,0 +1,59 @@
+/* Boom Platoon pages. Palette from apps/game/lib/ui/kit.dart (AppColors). */
+@font-face { font-family: Lilita; src: url(lilita.ttf) format("truetype"); font-display: swap; }
+:root {
+  color-scheme: light;
+  --olive: #5b6b3a; --olive-dark: #3f4b27; --sunset: #f4a259;
+  --dusk: #2b2350; --dusk-dark: #1a1533;
+  --cream: #f3efe6; --cream-deep: #e6ddcb; --card: #fbf8f1;
+  --soft: #6b6585; --link: #8e2e1f;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; padding: 0 20px 64px; background: var(--cream); color: var(--dusk);
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  overflow-wrap: break-word;
+}
+main { max-width: 42rem; margin: 0 auto; }
+a { color: var(--link); }
+a:hover { color: var(--dusk); }
+img { max-width: 100%; height: auto; display: block; }
+h1, h2 { font-family: Lilita, "Arial Rounded MT Bold", sans-serif; font-weight: 400; line-height: 1.2; }
+h1 { font-size: 2.2rem; margin: 0 0 8px; }
+h2 { font-size: 1.45rem; margin: 40px 0 10px; color: var(--olive-dark); }
+h3 { font-size: 1.05rem; margin: 26px 0 6px; }
+p { margin: 0 0 16px; }
+ul { margin: 0 0 16px; padding-left: 20px; }
+li { margin-bottom: 8px; }
+
+/* Inner pages */
+nav.crumbs { padding-top: 24px; }
+nav.crumbs a { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--dusk); font-family: Lilita, sans-serif; font-size: 1.15rem; }
+nav.crumbs img { width: 40px; height: 40px; border-radius: 10px; }
+header.page { padding: 24px 0 4px; }
+.meta { color: var(--soft); font-size: 0.9rem; margin: 0 0 24px; }
+.lede, .facts li { background: var(--card); border: 2px solid var(--cream-deep); border-bottom-width: 5px; border-radius: 16px; }
+.lede { padding: 16px 20px; }
+.lede p:last-child { margin-bottom: 0; }
+
+/* Landing */
+.hero {
+  margin: 0 calc(50% - 50vw); padding: 36px 20px 44px; text-align: center; color: var(--cream);
+  background: linear-gradient(180deg, var(--dusk-dark) 0, var(--dusk) 45%, #8a4a55 82%, var(--sunset) 100%);
+}
+.hero h1 { margin: 0; }
+.hero h1 img { width: min(320px, 78vw); margin: 0 auto 18px; }
+.hero .pitch { font-size: 1.2rem; line-height: 1.45; max-width: 28rem; margin: 0 auto 24px; }
+.soon {
+  display: inline-block; font-family: Lilita, sans-serif; font-size: 1.25rem; color: var(--cream);
+  background: var(--olive); border-radius: 16px; padding: 12px 26px; box-shadow: 0 5px 0 var(--olive-dark);
+}
+.facts { list-style: none; padding: 0; margin: 28px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.facts li { padding: 14px 16px; margin: 0; }
+.facts b { display: block; font-family: Lilita, sans-serif; font-weight: 400; font-size: 1.15rem; line-height: 1.25; }
+.facts span { color: var(--soft); font-size: 0.92rem; }
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.shots img { border-radius: 18px; border: 3px solid var(--dusk); width: 100%; }
+
+footer { margin-top: 52px; padding-top: 20px; border-top: 2px solid var(--cream-deep); color: var(--soft); font-size: 0.9rem; }
+footer p { margin: 0 0 8px; }
